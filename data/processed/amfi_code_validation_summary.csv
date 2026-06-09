@@ -1,0 +1,7 @@
+metric,value
+fund_master_rows,40
+nav_history_rows,46000
+unique_amfi_codes_in_fund_master,40
+unique_amfi_codes_in_nav_history,40
+codes_missing_in_nav_history,0
+extra_codes_in_nav_history,0
