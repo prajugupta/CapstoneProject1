@@ -1,0 +1,12 @@
+table,csv_file,csv_rows,db_rows,match
+dim_fund,cleaned_01_fund_master.csv,40,40,True
+fact_nav,cleaned_02_nav_history.csv,64320,64320,True
+fact_aum,cleaned_03_aum_by_fund_house.csv,90,90,True
+monthly_sip_inflows,cleaned_04_monthly_sip_inflows.csv,48,48,True
+category_inflows,cleaned_05_category_inflows.csv,144,144,True
+industry_folio_count,cleaned_06_industry_folio_count.csv,21,21,True
+fact_performance,cleaned_07_scheme_performance.csv,40,40,True
+fact_transactions,cleaned_08_investor_transactions.csv,32778,32778,True
+portfolio_holdings,cleaned_09_portfolio_holdings.csv,322,322,True
+benchmark_indices,cleaned_10_benchmark_indices.csv,8050,8050,True
+dim_date,derived,1608,1608,True
